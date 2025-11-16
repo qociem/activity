@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoQu - Jadwal Kegiatan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Jadwal Kegiatan Mingguan</h1>
+            <div class="week-nav">
+                <button id="prevWeek" onclick="changeWeek(-1)">‹ Minggu Sebelumnya</button>
+                <span id="currentWeek"></span>
+                <button id="nextWeek" onclick="changeWeek(1)">Minggu Selanjutnya ›</button>
+            </div>
+        </header>
+
+        <div class="schedule-grid">
+            <!-- Kolom hari akan di-generate oleh JavaScript -->
+        </div>
+
+        <div class="add-task-section">
+            <select id="daySelect">
+                <option value="">Pilih Hari</option>
+                <option value="senin">Senin</option>
+                <option value="selasa">Selasa</option>
+                <option value="rabu">Rabu</option>
+                <option value="kamis">Kamis</option>
+                <option value="jumat">Jumat</option>
+                <option value="sabtu">Sabtu</option>
+                <option value="minggu">Minggu</option>
+            </select>
+            <input type="text" id="taskInput" placeholder="Masukkan tugas kegiatan..." maxlength="100">
+            <button onclick="addTask()">Tambah Tugas</button>
+        </div>
+
+        <div class="instructions">
+            <p>Pilih hari, ketik tugas, tambah. Klik tugas untuk tandai selesai. Hapus dengan × (hover).</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
